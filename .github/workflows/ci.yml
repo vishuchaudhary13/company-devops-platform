@@ -1,0 +1,20 @@
+name: DevOps Pipeline
+
+on:
+  push:
+    branches:
+      - development
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Run Tests
+      run: echo "Testing..."
+
+    - name: Deployment
+      run: echo "Deploying..."

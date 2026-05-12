@@ -1,0 +1,27 @@
+name: DevOps Pipeline
+
+on:
+  push:
+    branches:
+      - development
+
+jobs:
+  build-test-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout Source
+      uses: actions/checkout@v4
+
+    - name: Build Stage
+      run: echo "Building Project..."
+
+    - name: Test Stage
+      run: echo "Running Tests..."
+
+    - name: Security Validation
+      run: echo "Security Checks..."
+
+    - name: Deployment Stage
+      run: echo "Deploying..."

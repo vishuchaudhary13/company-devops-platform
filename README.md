@@ -1,7 +1,7 @@
 # DevOps CI/CD Security Platform
 
 ## Objective
-Automated DevOps workflow using GitHub Actions, SonarQube and OPA.
+Implementation of a secure DevOps CI/CD workflow using GitHub Actions, SonarQube, and Open Policy Agent (OPA).
 
 ## Tools Used
 - Git & GitHub
@@ -12,23 +12,33 @@ Automated DevOps workflow using GitHub Actions, SonarQube and OPA.
 - Shell Scripting
 
 ## Folder Structure
-
-## Linux Administration Tasks
+- configs/
+- deployments/
+- policies/
+- reports/
+- backups/
+- artifacts/
 
 ## Git Workflow
-- branching
-- rebase
-- stash
-- cherry-pick
-- revert
-- reset
+- Branching
+- Rebase
+- Cherry-pick
+- Revert
+- Reset
+- Stash
 
 ## CI/CD Pipeline
+GitHub Actions pipeline with:
+- Build
+- Test
+- Security Validation
+- Deployment
 
 ## SonarQube Integration
+Static code analysis and quality gate validation.
 
 ## OPA Policies
-
-## Screenshots
+Security policy enforcement and deployment validation.
 
 ## Conclusion
+Secure enterprise DevOps workflow successfully implemented.
